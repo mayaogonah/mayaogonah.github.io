@@ -10,20 +10,19 @@ pagetitle: "Maya G T Ogonah"
 
 ### Github repositories
 
-#### **Completed projects**
+#### **Neuropsychiatric epidemiology**
 
-- [`forensic-risk`](https://github.com/mayaogonah/forensic-risk) (author). R/Quarto code repository for the manuscript ['Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis'](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext). 
+- [`cohort-sail`](https://github.com/mayaogonah/cohort-sail) (author), R/Quarto repository for the manuscript 'Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study' (in press)
+
+- [`psychiatric-tbims`](https://github.com/mayaogonah/psychiatric-tbims) (author), R/Quarto repository for the manuscript 'Psychiatric indices associated with violent versus nonviolent traumatic brain injury' (in press)
 
 - [`tbi-umbrella`](https://github.com/mayaogonah/tbi-umbrella) (author), R/Quarto code repository for the manuscript ['An umbrella review of health outcomes following traumatic brain injury'](https://www.nature.com/articles/s44220-024-00356-5).  
 
-- [`prognostic-modelling`](https://github.com/mayaogonah/prognostic-modelling) (author), R/Quarto code repository for the manuscripts ['Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model'](https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072). 
+
+#### **Risk assessment and predictive modelling** 
 
 - [`predicting-self-harm`](https://github.com/mayaogonah/predicting-self-harm) (author), R/Quarto repository for the manuscript ['Clinical prediction model for self-harm after adolescent traumatic brain injury'](https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042)
 
-#### **Ongoing projects (under review)**
+- [`prognostic-modelling`](https://github.com/mayaogonah/prognostic-modelling) (author), R/Quarto code repository for the manuscripts ['Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model'](https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072). 
 
-- [`cohort-sail`](https://github.com/mayaogonah/cohort-sail) (author), R/Quarto repository for the manuscript 'Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study' (under review). 
-
-- [`psychiatric-tbims`](https://github.com/mayaogonah/psychiatric-tbims) (author), R/Quarto repository for the manuscript 'Psychiatric predictors of violent traumatic brain injury: results from the TBIMS study' (under review). 
-
-
+- [`forensic-risk`](https://github.com/mayaogonah/forensic-risk) (author). R/Quarto code repository for the manuscript ['Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis'](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext). 
