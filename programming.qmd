@@ -8,7 +8,7 @@ pagetitle: "Maya G T Ogonah"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
 
-A portfolio of analytical and data visualisation techniques applied to neuropsychiatric epidemiological and prediction modelling research. The examples below showcase my experience reproducible statistical modelling and data analysis using R and Quarto.
+A portfolio of analytical and data visualisation techniques applied to neuropsychiatric epidemiological and prediction modelling research. The examples below showcase my experience in reproducible data analysis using R and Quarto.
 
 #### **Survival analysis**
 
