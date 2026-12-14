@@ -7,7 +7,7 @@ pagetitle: "Maya G T Ogonah"
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-### Selected publications  
+### Publications  
   
 #### **Neuropsychiatric epidemiology**
 
@@ -20,7 +20,7 @@ pagetitle: "Maya G T Ogonah"
 **Ogonah, M.G.T**. & Botchway, S. (2025) Research Briefing: Physical and mental health after traumatic brain injury. *Nature Mental Health*. [https://doi.org/10.1038/s44220-024-00362-7](https://doi.org/10.1038/s44220-024-00362-7) [Research Briefing]
   
 
-#### **Prognostic models** 
+#### **Predictive modelling** 
 
 **Ogonah, M. G. T.**, Mavroudis, I., Whiting, D., & Fazel, S. (2026). Clinical prediction model for self-harm after adolescent traumatic brain injury. *The Journal of Neuropsychiatry and Clinical Neurosciences*. [https://doi.org/10.1176/appi.neuropsych.20260042](https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042)
 
@@ -36,7 +36,7 @@ Girgis, R. R., Hesson, H., Gallagher, G. F., Hunterton, C. K., Mazero, M. D., **
 **Ogonah, M. G. T.**, Seyedalehi, A., Whiting, D., & Fazel, S. (2023). Violence risk assessment instruments in forensic psychiatric populations: A systematic review and meta-analysis of their performance. *The Lancet Psychiatry*, 10, 780-789. [https://doi.org/10.1016/S2215-0366(23)00256-0](https://doi.org/10.1016/S2215-0366(23)00256-0)
 
 
-#### **Simulation training**
+#### **Mental health simulation training**
 
 **Ogonah M. G. T.**, Vega, M. O., Valdearenas, L., Cross, S., & Attoe, C. (2021). Mental health crises in the emergency department: simulation training for interprofessional collaboration and teamwork attitudes. *International Journal of Healthcare Simulation*, 1(1), 11-27. [https://www.ijohs.com/article/doi/10.54531/OWXJ2519](https://www.ijohs.com/article/doi/10.54531/OWXJ2519)
 
