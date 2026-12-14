@@ -1,0 +1,22 @@
+
+/* Publications page styling */
+
+#refs .csl-entry {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eeeeee;
+  line-height: 1.7;
+}
+
+#refs a {
+  color: #2878b5;
+  text-decoration: none;
+}
+
+#refs a:hover {
+  text-decoration: underline;
+}
+
+#refs {
+  margin-top: 2rem;
+}
