@@ -1,5 +1,5 @@
 ---
-title: " "
+title: "Recent talks"
 pagetitle: "Maya G T Ogonah"
 ---
 
@@ -7,7 +7,6 @@ pagetitle: "Maya G T Ogonah"
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-### Recent talks 
 
 + Maya G T Ogonah, DPhil. "Trajectories of Violent Behavior following Pediatric Traumatic Brain Injury: Evidence from the ABCD Study" EPA Section of Epidemiology and Social Psychiatry, September 18, 2026. 
 

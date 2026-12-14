@@ -8,12 +8,12 @@ website:
     left:
       - text: "Brief CV"
         href: cv.qmd
+      - text: "Analytical methods"
+        href: programming.qmd
       - text: "Publications"
         href: research.qmd
       - text: "Talks"
         href: talks.qmd
-      - text: "Repositories"
-        href: programming.qmd
 
 format:
   html:

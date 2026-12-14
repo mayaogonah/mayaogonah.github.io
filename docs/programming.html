@@ -97,16 +97,16 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Brief CV</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link active" href="./programming.html" aria-current="page"> 
+<span class="menu-text">Analytical methods</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./research.html"> 
-<span class="menu-text">Research</span></a>
+<span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./talks.html"> 
 <span class="menu-text">Talks</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./programming.html" aria-current="page"> 
-<span class="menu-text">Repositories</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -119,43 +119,91 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#github-repositories" id="toc-github-repositories" class="nav-link active" data-scroll-target="#github-repositories">Github repositories</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Data analysis and visualisation</h1>
+</div>
 
 
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
 
 
 <p><link rel="stylesheet" href="styles.css" type="text/css"></p>
 <p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
-<section id="github-repositories" class="level3">
-<h3 class="anchored" data-anchor-id="github-repositories">Github repositories</h3>
-<section id="neuropsychiatric-epidemiology" class="level4">
-<h4 class="anchored" data-anchor-id="neuropsychiatric-epidemiology"><strong>Neuropsychiatric epidemiology</strong></h4>
+<p>A portfolio of analytical and data visualisation techniques applied to neuropsychiatric epidemiological and prediction modelling research. The examples below showcase my experience reproducible statistical modelling and data analysis using R and Quarto.</p>
+<section id="survival-analysis" class="level4">
+<h4 class="anchored" data-anchor-id="survival-analysis"><strong>Survival analysis</strong></h4>
+<p><em>Time-to-event analysis · Kaplan–Meier estimation · Cox proportional hazards regression</em></p>
+<p>I have used survival analysis to investigate the time to adverse outcomes following traumatic brain injury (TBI). This has included estimating survival probabilities using Kaplan–Meier methods and applying Cox proportional hazards regression to examine associations between TBI and subsequent outcomes, including self-harm and victimisation.</p>
+<p><code>Research project</code></p>
 <ul>
-<li><p><a href="https://github.com/mayaogonah/cohort-sail"><code>cohort-sail</code></a> (author), R/Quarto repository for the manuscript ‘Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study’ (in press)</p></li>
-<li><p><a href="https://github.com/mayaogonah/psychiatric-tbims"><code>psychiatric-tbims</code></a> (author), R/Quarto repository for the manuscript ‘Psychiatric indices associated with violent versus nonviolent traumatic brain injury’ (in press)</p></li>
-<li><p><a href="https://github.com/mayaogonah/tbi-umbrella"><code>tbi-umbrella</code></a> (author), R/Quarto code repository for the manuscript <a href="https://www.nature.com/articles/s44220-024-00356-5">‘An umbrella review of health outcomes following traumatic brain injury’</a>.</p></li>
+<li><a href="https://github.com/mayaogonah/cohort-sail"><strong>cohort-sail</strong></a> — R/Quarto analysis repository for the publication “<em>Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study</em>”.</li>
 </ul>
 </section>
-<section id="risk-assessment-and-predictive-modelling" class="level4">
-<h4 class="anchored" data-anchor-id="risk-assessment-and-predictive-modelling"><strong>Risk assessment and predictive modelling</strong></h4>
+<section id="clinical-prediction-modelling" class="level4">
+<h4 class="anchored" data-anchor-id="clinical-prediction-modelling"><strong>Clinical prediction modelling</strong></h4>
+<p><em>Cox regression · Model development · Internal validation · AUC · Discrimination and calibration</em></p>
+<p>I have developed clinical prediction models to estimate the risk of adverse outcomes, including self-harm and violent victimisation, following adolescent TBI. My work has involved identifying salient risk factors factors, fitting Cox regression models, performing internal validation using bootstrap resampling, and evaluating model performance through discrimination and calibration.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/prediction-image.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>E.g., Smoothed calibration plots</figcaption>
+</figure>
+</div>
+<p><code>Research projects</code></p>
 <ul>
-<li><p><a href="https://github.com/mayaogonah/predicting-self-harm"><code>predicting-self-harm</code></a> (author), R/Quarto repository for the manuscript <a href="https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042">‘Clinical prediction model for self-harm after adolescent traumatic brain injury’</a></p></li>
-<li><p><a href="https://github.com/mayaogonah/prognostic-modelling"><code>prognostic-modelling</code></a> (author), R/Quarto code repository for the manuscripts <a href="https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072">‘Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model’</a>.</p></li>
-<li><p><a href="https://github.com/mayaogonah/forensic-risk"><code>forensic-risk</code></a> (author). R/Quarto code repository for the manuscript <a href="https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext">‘Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis’</a>.</p></li>
+<li><p><a href="https://github.com/mayaogonah/predicting-self-harm"><strong>predicting-self-harm</strong></a> — R/Quarto analysis repository for the <a href="https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042">publication</a> “<em>Clinical prediction model for self-harm after adolescent traumatic brain injury</em>”.</p></li>
+<li><p><a href="https://github.com/mayaogonah/prognostic-modelling"><strong>prognostic-modelling</strong></a> — R/Quarto analysis repository for the <a href="https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072">publication</a> “<em>Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model</em>”.</p></li>
+</ul>
+</section>
+<section id="logistic-regression" class="level4">
+<h4 class="anchored" data-anchor-id="logistic-regression"><strong>Logistic regression</strong></h4>
+<p><em>Logistic regression · Adjusted odds ratios </em></p>
+<p>I have applied logistic regression in cross-sectional research to investigate associations between psychiatric characteristics and TBI injury mechanisms. This has included estimating adjusted odds ratios (ORs), calculating 95% confidence intervals and accounting for potential confounding through covariate adjustment.</p>
+<p><code>Research project</code></p>
+<ul>
+<li><a href="https://github.com/mayaogonah/psychiatric-tbims"><strong>psychiatric-tbims</strong></a> — R/Quarto analysis repository for the publication “<em>Psychiatric indices associated with violent versus nonviolent traumatic brain injury</em>”.</li>
+</ul>
+</section>
+<section id="systematic-reviews-and-meta-analysis" class="level4">
+<h4 class="anchored" data-anchor-id="systematic-reviews-and-meta-analysis"><strong>Systematic reviews and meta-analysis</strong></h4>
+<p><em>Evidence synthesis · Random-effects models · Inverse-variance weighting · Forest plots</em></p>
+<p>I have conducted systematic reviews and meta-analyses to synthesise evidence on the performance of violence risk assessment instruments. My experience includes extracting predictive performance estimates from external validation studies, pooling logit-transformed areas under the receiver operating characteristic curve (AUCs) and their standard errors using inverse-variance random-effects models, and presenting pooled estimates and heterogeneity using forest plots. I also conducted an umbrella synthesising findings across numerous systematic reviews and presented findings descriptively using forest plots.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/forest-plot.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Meta-analysis</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/umbrella-forest.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>Descriptive forest plot</figcaption>
+</figure>
+</div>
+<p><code>Research projects</code></p>
+<ul>
+<li><p><a href="https://github.com/mayaogonah/forensic-risk"><strong>forensic-risk</strong></a> — R/Quarto analysis repository for the <a href="https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext">publication</a> “<em>Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis</em>”.</p></li>
+<li><p><a href="https://github.com/mayaogonah/tbi-umbrella"><strong>tbi-umbrella</strong></a> — R/Quarto analysis repository for the <a href="https://www.nature.com/articles/s44220-024-00356-5">publication</a> “<em>An umbrella review of health outcomes following traumatic brain injury</em>”.</p></li>
 </ul>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->

@@ -1,5 +1,5 @@
 ---
-title: " "
+title: "Data analysis and visualisation"
 pagetitle: "Maya G T Ogonah"
 ---
 
@@ -8,21 +8,54 @@ pagetitle: "Maya G T Ogonah"
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
 
-### Github repositories
+A portfolio of analytical and data visualisation techniques applied to neuropsychiatric epidemiological and prediction modelling research. The examples below showcase my experience reproducible statistical modelling and data analysis using R and Quarto.
 
-#### **Neuropsychiatric epidemiology**
+#### **Survival analysis**
 
-- [`cohort-sail`](https://github.com/mayaogonah/cohort-sail) (author), R/Quarto repository for the manuscript 'Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study' (in press)
+*Time-to-event analysis · Kaplan–Meier estimation · Cox proportional hazards regression*
 
-- [`psychiatric-tbims`](https://github.com/mayaogonah/psychiatric-tbims) (author), R/Quarto repository for the manuscript 'Psychiatric indices associated with violent versus nonviolent traumatic brain injury' (in press)
+I have used survival analysis to investigate the time to adverse outcomes following traumatic brain injury (TBI). This has included estimating survival probabilities using Kaplan–Meier methods and applying Cox proportional hazards regression to examine associations between TBI and subsequent outcomes, including self-harm and victimisation.
 
-- [`tbi-umbrella`](https://github.com/mayaogonah/tbi-umbrella) (author), R/Quarto code repository for the manuscript ['An umbrella review of health outcomes following traumatic brain injury'](https://www.nature.com/articles/s44220-024-00356-5).  
+`Research project`
 
+- [**cohort-sail**](https://github.com/mayaogonah/cohort-sail) — R/Quarto analysis repository for the publication "*Risk of self-harm and victimisation after traumatic brain injury in childhood and adolescence: a nationwide cohort study*".
 
-#### **Risk assessment and predictive modelling** 
+#### **Clinical prediction modelling**
 
-- [`predicting-self-harm`](https://github.com/mayaogonah/predicting-self-harm) (author), R/Quarto repository for the manuscript ['Clinical prediction model for self-harm after adolescent traumatic brain injury'](https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042)
+*Cox regression · Model development · Internal validation · AUC · Discrimination and calibration*
 
-- [`prognostic-modelling`](https://github.com/mayaogonah/prognostic-modelling) (author), R/Quarto code repository for the manuscripts ['Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model'](https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072). 
+I have developed clinical prediction models to estimate the risk of adverse outcomes, including self-harm and violent victimisation, following adolescent TBI. My work has involved identifying salient risk factors factors, fitting Cox regression models, performing internal validation using bootstrap resampling, and evaluating model performance through discrimination and calibration.
 
-- [`forensic-risk`](https://github.com/mayaogonah/forensic-risk) (author). R/Quarto code repository for the manuscript ['Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis'](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext). 
+![E.g., Smoothed calibration plots](images/prediction-image.png){width="85%" fig-align="center"}
+
+`Research projects`
+
+- [**predicting-self-harm**](https://github.com/mayaogonah/predicting-self-harm) — R/Quarto analysis repository for the [publication](https://psychiatryonline.org/doi/10.1176/appi.neuropsych.20260042) "*Clinical prediction model for self-harm after adolescent traumatic brain injury*".
+
+- [**prognostic-modelling**](https://github.com/mayaogonah/prognostic-modelling) — R/Quarto analysis repository for the [publication](https://injuryprevention.bmj.com/content/early/2026/06/25/ip-2025-046072) "*Violent victimisation after adolescent traumatic brain injury: development and validation of a clinical prediction model*".
+
+#### **Logistic regression**
+
+*Logistic regression · Adjusted odds ratios *
+
+I have applied logistic regression in cross-sectional research to investigate associations between psychiatric characteristics and TBI injury mechanisms. This has included estimating adjusted odds ratios (ORs), calculating 95% confidence intervals and accounting for potential confounding through covariate adjustment.
+
+`Research project`
+
+- [**psychiatric-tbims**](https://github.com/mayaogonah/psychiatric-tbims) — R/Quarto analysis repository for the publication "*Psychiatric indices associated with violent versus nonviolent traumatic brain injury*".
+
+#### **Systematic reviews and meta-analysis**
+
+*Evidence synthesis · Random-effects models · Inverse-variance weighting · Forest plots*
+
+I have conducted systematic reviews and meta-analyses to synthesise evidence on the performance of violence risk assessment instruments. My experience includes extracting predictive performance estimates from external validation studies, pooling logit-transformed areas under the receiver operating characteristic curve (AUCs) and their standard errors using inverse-variance random-effects models, and presenting pooled estimates and heterogeneity using forest plots. I also conducted an umbrella synthesising findings across numerous systematic reviews and presented findings descriptively using forest plots. 
+
+![Meta-analysis](images/forest-plot.png){width="85%" fig-align="center"}
+
+![Descriptive forest plot](images/umbrella-forest.png){width="85%" fig-align="center"}
+
+`Research projects`
+
+- [**forensic-risk**](https://github.com/mayaogonah/forensic-risk) — R/Quarto analysis repository for the [publication](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366(23)00256-0/fulltext) "*Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis*".
+
+- [**tbi-umbrella**](https://github.com/mayaogonah/tbi-umbrella) — R/Quarto analysis repository for the [publication](https://www.nature.com/articles/s44220-024-00356-5) "*An umbrella review of health outcomes following traumatic brain injury*".

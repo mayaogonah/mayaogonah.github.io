@@ -1,5 +1,5 @@
 ---
-title: " "
+title: "Brief CV"
 pagetitle: "Maya G T Ogonah"
 ---
 
@@ -7,40 +7,43 @@ pagetitle: "Maya G T Ogonah"
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
 
-### Brief CV
 
-#### **Research experience**
+Research experience
+---
 
-- 2025-2027: Postdoctoral Research Scientist at Columbia University (NYC, United States);
+**Postdoctoral Research Scientist** at Columbia University (2025-2027) - NYC, United States
 
-- 2021-2025: DPhil Candidate at the University of Oxford (Oxford, United Kingdom);
+**DPhil Candidate** in Psychiatry at the University of Oxford (2021-2025) - Oxford, United Kingdom
 
-- 2024-2025: Academic Tutor at the University of Georgia at Oxford Programme (Oxford, United Kingdom);
+**Academic Tutor** at the University of Georgia at Oxford Programme (2024-2025) - Oxford, United Kingdom
 
-- 2021: Charity Research Intern at Hope for Children (Remote);
+**Charity Research Intern** at Hope for Children (2021) - Remote
 
-- 2021: Health Data Research Intern at University College London Institute of Informatics (London, United Kingdom);
+**Health Data Research Intern** at University College London Institute of Informatics (2021) - London, United Kingdom
 
-- 2020: Honorary Assistant Psychologist at Maudsley Simulation and Learning (London, United Kingdom)
+**Honorary Assistant Psychologist** at Maudsley Simulation and Learning (202) - London, United Kingdom
 
-#### **Education**
+Education
+---
 
-- 2025: DPhil in Psychiatry from [University of Oxford](https://www.ox.ac.uk/admissions/graduate/courses/dphil-psychiatry). DPhil dissertation *"Violence Perpetration, Victimisation, and Self-Harm in Traumatic Brain Injury An Evidence Synthesis, Epidemiological, and Risk Modelling Approach"* is available [here](https://ora.ox.ac.uk/objects/uuid:f6872374-96f6-4a32-ab60-364abaefb8cb).
+DPhil in Psychiatry from University of Oxford (2025). DPhil [dissertation](https://ora.ox.ac.uk/objects/uuid:f6872374-96f6-4a32-ab60-364abaefb8cb): *"Violence Perpetration, Victimisation, and Self-Harm in Traumatic Brain Injury An Evidence Synthesis, Epidemiological, and Risk Modelling Approach"*
 
-- 2021: Bachelors of Science (Hons) in Psychology from [King's College London](https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc). BSc dissertation *"Evaluating School-Type Effects on Intellectual Humility: Does the Prevalence of Psychopathic Traits Partially Explain the Relationship?"*
 
-#### **Awards**
+Bachelors of Science (Hons) in Psychology from King's College London (2021). BSc dissertation: *"Evaluating School-Type Effects on Intellectual Humility: Does the Prevalence of Psychopathic Traits Partially Explain the Relationship?"*
 
-- 2026: 2026-27 AAUW American Postdoctoral Research Leave Fellowship, American Association of University Women ($50,000)
+Awards
+---
 
-- 2026: Alwyn Lishman Prize, British Neuropsychiatry Association (£250)
+**AAUW American Postdoctoral Research Leave Fellowship**, American Association of University Women (2026: $50,000)
 
-- 2025: Vice Chancellor’s Excellence Across Oxford: Commitment to Equality, Diversity, and Inclusion Award, University of Oxford
+**Alwyn Lishman Prize**, British Neuropsychiatry Association (2026; £250)
 
-- 2024: Travel Award, Guarantors of the Brain (£600)
+**Vice Chancellor’s Excellence Across Oxford**: Commitment to Equality, Diversity, and Inclusion Award, University of Oxford (2025)
 
-- 2024: Academic Activity Award, Linacre College (£300)
+**Travel Award**, Guarantors of the Brain (2024; £600)
 
-- 2024: Race Equality Recognition Award, Department of Psychiatry, University of Oxford
+**Academic Activity Award**, Linacre College (2024; £300)
 
-- 2021: Academic Futures Oxford Graduate Scholarship for DPhil study, University of Oxford (course fees and stipend)
+**Race Equality Recognition Award**, Department of Psychiatry, University of Oxford (2024)
+
+**Academic Futures Oxford Graduate Scholarship** for DPhil study, University of Oxford (2021; course fees and stipend)
