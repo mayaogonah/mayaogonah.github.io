@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 bibliography: publications.bib
+csl: apa.csl
 nocite: |
   @*
 format:
@@ -12,3 +13,54 @@ My publications in neuropsychiatric epidemiology, prediction modelling and evide
 
 ::: {#refs}
 :::
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+  document.querySelectorAll("#refs .csl-entry").forEach(function(entry) {
+
+    // Find your name, allowing for different punctuation
+    const regex = /Ogonah,\s*M\.?\s*G\.?\s*T\.?/gi;
+
+    // Avoid modifying HTML directly
+    const walker = document.createTreeWalker(
+      entry,
+      NodeFilter.SHOW_TEXT
+    );
+
+    let node;
+
+    while (node = walker.nextNode()) {
+
+      if (regex.test(node.textContent)) {
+
+        regex.lastIndex = 0;
+
+        const parts = node.textContent.split(regex);
+
+        const matches = node.textContent.match(regex);
+
+        if (matches) {
+          const fragment = document.createDocumentFragment();
+
+          parts.forEach((part, i) => {
+            fragment.appendChild(document.createTextNode(part));
+
+            if (matches[i]) {
+              const strong = document.createElement("strong");
+              strong.textContent = matches[i];
+              fragment.appendChild(strong);
+            }
+          });
+
+          node.parentNode.replaceChild(fragment, node);
+        }
+
+        regex.lastIndex = 0;
+      }
+    }
+
+  });
+
+});
+</script>
